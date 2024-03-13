@@ -1,0 +1,3 @@
+/build/*
+!build/a_star_node
+.vscode/
